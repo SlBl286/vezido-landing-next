@@ -10,6 +10,7 @@ const MENU_ITEMS = [
   { label: "Trang chủ", href: "/" },
   { label: "Lịch học", href: "/schedule" },
   { label: "Khóa học", href: "/pricing" },
+  { label: "Workshop", href: "/workshop" },
   { label: "Kết quả học tập", href: "/portfolio" },
   { label: "Liên hệ", href: "/contact" },
 ];
